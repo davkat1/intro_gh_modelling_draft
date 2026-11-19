@@ -16,3 +16,8 @@ chapters:
       - file: notebooks/L2_implementing_the_crop_model/202_running_the_model_in_greenlight.ipynb
       - file: notebooks/L2_implementing_the_crop_model/203_analyzing_the_model
       - file: notebooks/L2_implementing_the_crop_model/204_summary
+
+    - file: notebooks/L3_a_tunnel_gh_model/300_a_tunnel_gh_model
+      sections:
+        - file: notebooks/L3_a_tunnel_gh_model/301_tunnel_model_variables
+
