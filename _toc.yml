@@ -20,4 +20,7 @@ chapters:
     - file: notebooks/L3_a_tunnel_gh_model/300_a_tunnel_gh_model
       sections:
         - file: notebooks/L3_a_tunnel_gh_model/301_tunnel_model_variables
+        - file: notebooks/L3_a_tunnel_gh_model/302_reorganizing_the_model
+        - file: notebooks/L3_a_tunnel_gh_model/303_adding_defs_and_refs
+
 
