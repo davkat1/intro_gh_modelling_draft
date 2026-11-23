@@ -13,7 +13,7 @@ chapters:
     - file: notebooks/L2_implementing_the_crop_model/200_implementing_the_crop_model
       sections:
       - file: notebooks/L2_implementing_the_crop_model/201_defining_the_model_in_dict
-      - file: notebooks/L2_implementing_the_crop_model/202_running_the_model_in_greenlight.ipynb
+      - file: notebooks/L2_implementing_the_crop_model/202_running_the_model_in_greenlight
       - file: notebooks/L2_implementing_the_crop_model/203_analyzing_the_model
       - file: notebooks/L2_implementing_the_crop_model/204_summary
 
@@ -22,5 +22,8 @@ chapters:
         - file: notebooks/L3_a_tunnel_gh_model/301_tunnel_model_variables
         - file: notebooks/L3_a_tunnel_gh_model/302_reorganizing_the_model
         - file: notebooks/L3_a_tunnel_gh_model/303_adding_defs_and_refs
+        - file: notebooks/L3_a_tunnel_gh_model/304_defining_the_model_in_dict
+        - file: notebooks/L3_a_tunnel_gh_model/305_running_the_model_in_greenlight
+        - file: notebooks/L3_a_tunnel_gh_model/306_summary
 
 
