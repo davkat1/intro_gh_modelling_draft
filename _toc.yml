@@ -26,4 +26,8 @@ chapters:
         - file: notebooks/L3_a_tunnel_gh_model/305_running_the_model_in_greenlight
         - file: notebooks/L3_a_tunnel_gh_model/306_summary
 
-
+    - file: notebooks/L4_including_dynamics/400_including_dynamics
+      sections:
+        - file: notebooks/L4_including_dynamics/401_adding_variable_weather
+        - file: notebooks/L4_including_dynamics/402_from_steady_state_to_ode
+        - file: notebooks/L4_including_dynamics/406_summary
