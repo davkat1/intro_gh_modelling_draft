@@ -10,10 +10,7 @@ html:
   favicon: favicon.ico
   extra_footer: |
     <p>
-      When officially published, this work will be licensed under a
-      <a href="https://creativecommons.org/licenses/by-nc/4.0/">
-        Creative Commons Attribution-NonCommercial 4.0 International License
-      </a>. The work is not considered published yet and currently the copyright holder grants no permission to use, reuse, or distribute this work.
+      This work is not considered published yet and currently the copyright holder grants no permission to use, reuse, or distribute this work.
     </p>
 repository:
   url: https://github.com/davkat1/intro_gh_modelling_draft/

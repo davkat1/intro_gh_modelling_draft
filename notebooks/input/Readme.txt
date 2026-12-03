@@ -13,3 +13,9 @@ Weather data from Bleiswijk, The Netherlands. From 20/10/2009 at 00:00, until 07
 	The column iGlob - Outdoor global solar radiation in W/m2
 	Was modified to Iw - Outdoor solar PAR radiation in W/m2
 	By multiplying iGlob by 0.5
+	
+- Tunnel_model_input_Bleiswijk_from_20091020.csv:
+	A modified version of Bleiswijk_from_20091020.csv
+	The column tSoOut has been renamed as tOut
+	The column iGlob has been renamed as iSun
+	The columns vpOut, co2Out, wind, dayRadSum, isDay, isDaySmooth, hElevation have been removed
